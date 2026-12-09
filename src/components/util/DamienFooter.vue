@@ -18,6 +18,16 @@
           <span class="sr-only"> (opens a new window)</span>
         </a>
       </div>
+      <div class="px-3 py-1">
+        <a
+          id="footer-accessibility-link"
+          class="footer-link"
+          href="https://dap.berkeley.edu/get-help/report-web-accessibility-issue"
+          target="_blank"
+        >
+          Accessibility<span class="sr-only"> (opens a new window)</span>
+        </a>
+      </div>
       <div class="ml-auto px-3 py-1">
         <span v-if="contextStore.config.isVueAppDebugMode && screenReaderAlert.message">
           {{ screenReaderAlert.message }}
